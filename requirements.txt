@@ -1,8 +1,8 @@
-torch==2.6.0
-torchvision==0.21.0
-numpy==1.26.4
-pandas==2.2.3
-matplotlib==3.7.2
+torch==2.10.0
+torchvision==0.25.0
+numpy==2.0.2
+pandas==2.3.3
+matplotlib==3.10.0
 scikit-image==0.25.2
-Pillow==11.2.1
-tqdm
+Pillow==11.3.0
+scipy==1.16.3
