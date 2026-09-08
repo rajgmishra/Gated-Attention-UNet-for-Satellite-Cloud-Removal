@@ -30,14 +30,6 @@ The same architecture, preprocessing steps, loss function, and training configur
 
 ---
 
-### 3. best_gated_attention_unet_rice1.pt
-
-This file contains the pretrained PyTorch checkpoint of the Gated Attention U-Net model trained on the RICE1 dataset.
-
-The checkpoint corresponds to the best-performing model selected from three independent training runs with different random seeds.
-
-It is provided to support direct model loading, inference, and reproducibility without requiring retraining.
-
 ## Dataset
 
 The experiments use the publicly available RICE dataset:
