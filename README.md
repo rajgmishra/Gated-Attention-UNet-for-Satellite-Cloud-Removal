@@ -54,7 +54,8 @@ The final Gated Attention U-Net configuration is independently trained and evalu
 All experimental results reported in the manuscript can be reproduced directly from the provided notebooks. The pretrained RICE1 Gated Attention U-Net checkpoint is also included for inference and verification purposes.
 
 ## Citation
-Raj Gaurav Mishra, Anuj Kumar, Sangeeta Pant, Ketan Kotecha, Ajith Abraham, Cloud Removal from Satellite Imagery using a Lightweight Gated Attention U-Net.
+Raj Gaurav Mishra, Anuj Kumar, Sangeeta Pant, Ketan Kotecha, Ajith Abraham, Cloud Removal from Satellite Imagery using a Lightweight Gated Attention U-Net, MethodsX,
+Volume 17, 2026, 104229, ISSN 2215-0161, https://doi.org/10.1016/j.mex.2026.104229.
 
 ## License
 
